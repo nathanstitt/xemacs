@@ -1,0 +1,16 @@
+(custom-set-variables
+ '(browse-url-netscape-startup-arguments nil)
+ '(gnus-no-groups-message "No gnus is good gnus!")
+ '(paren-mode (quote blink-paren) nil (paren))
+ '(browse-url-netscape-program "gnome-moz-remote")
+ '(delete-key-deletes-forward t)
+ '(column-number-mode t)
+ '(gnuserv-program (concat exec-directory "/gnuserv"))
+ '(browse-url-netscape-arguments nil)
+ '(line-number-mode t)
+ '(mail-user-agent (quote message-user-agent))
+ '(browse-url-new-window-p nil)
+ '(user-mail-address "nathan@allmed.net"))
+(custom-set-faces
+ '(default ((t (:family "Fixed"))) t)
+ '(cperl-pod-face ((t (:foreground "blue")))))
